@@ -1,0 +1,3 @@
+{"person_id":1,"first_name":"Anna","last_name":"Jensen","address":"Nørregade","street_number":"12","password":"$2a$12$Xh7D6LD1/2NwkV/cqZUsK.cuYaKT1sr1kad8ohF/Cd/VoCVfZyVl2","enabled":true}
+{"person_id":2,"first_name":"Jonas","last_name":"Larsen","address":"Øster Allé","street_number":"7A","password":"$2a$12$9vaG.sP/i5pY0HgGde7OP.m3P7I5bC6ail1JIcmYDh0gL0zrdOsF2","enabled":false}
+{"person_id":3,"first_name":"Sara","last_name":"Nielsen","address":"Vestergade","street_number":"45","password":"$2a$12$oHxyoAfsi88S3zbcA4j9MelwPdKtwCEpRx9hE7XLDTYX/9V8FEF1S","enabled":true}
